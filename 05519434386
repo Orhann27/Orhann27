@@ -1,9 +1,13 @@
-05519434386
+0551 088 99 71
+
 import random
 
-def kod_olustur():
+def kod_olustur():from twilio.rest import Client
+import random
+
+def sms_kodu_olustur():
     return str(random.randint(100000, 999999))
-    
+
 account_sid = 'TWILIO_ACCOUNT_SID'  # Twilio'dan alınan SID
 auth_token = 'TWILIO_AUTH_TOKEN'    # Twilio'dan alınan Auth Token
 client = Client(account_sid, auth_token)
@@ -23,10 +27,47 @@ import random
 def sms_kodu_olustur():
     return str(random.randint(100000, 999999))
 
+account_sid = 'TWILIO_ACCOUNT_SID'  # Twilio'dan alınan SID
+auth_token = 'TWILIO_AUTH_TOKEN'    # Twilio'dan alınan Auth Token
+client = Client(account_sid, auth_token)
+
+kod = sms_kodu_olustur()
+mesaj = f"SMS doğrulama kodunuz: {kod}"
+
+message = client.messages.create(
+    body=mesaj,
+    from_='+1XXXXXXXXXX',      # Twilio'dan aldığınız numara
+    to='+905510889971'         # SMS göndereceğiniz numara
+)
+
+print("SMS gönderildi:", message.sid)def sms_kodu_olustur():
+    return str(random.randint(100000, 999999))
+
 # Örnek kullanım
 print("SMS doğrulama kodunuz: {}".format(sms_kodu_olustur()))
 print
 ().
 
+
 print(kod_olustur())
 8765
+from twilio.rest import Client
+import random
+
+def sms_kodu_olustur():
+    return str(random.randint(100000, 999999))
+
+    account_sid = 'TWILIO_ACCOUNT_SID'  # Twilio'dan alınan SID
+    auth_token = 'TWILIO_AUTH_TOKEN'    # Twilio'dan alınan Auth Token
+    client = Client(account_sid, auth_token)
+
+    kod = sms_kodu_olustur()
+    mesaj = f"SMS doğrulama kodunuz: {kod}"
+
+    message = client.messages.create(
+        body=mesaj,
+            from_='+1XXXXXXXXXX',      # Twilio'dan aldığınız numara
+                to='+905510889971'         # SMS göndereceğiniz numara
+                )
+
+                print("SMS gönderildi:", message.sid)
