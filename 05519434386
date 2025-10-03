@@ -1,1 +1,15 @@
 05519434386
+import random
+
+def kod_olustur():
+    return str(random.randint(100000, 999999))
+    
+# SMS ile göndermek için 6 haneli kod oluşturur
+def sms_kodu_olustur():
+    return str(random.randint(100000, 999999))
+
+# Örnek kullanım
+print("SMS doğrulama kodunuz: {}".format(sms_kodu_olustur()))
+
+print(kod_olustur())
+8765
