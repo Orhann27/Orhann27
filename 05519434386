@@ -44,8 +44,8 @@ print("SMS gönderildi:", message.sid)def sms_kodu_olustur():
     return str(random.randint(100000, 999999))
 
 # Örnek kullanım
-print("SMS doğrulama kodunuz: {}".format(sms_kodu_olustur()))
-print
+print("SMS doğrulama kodunuz: }".format(sms_kodu_olustur()))
+
 ().
 
 
@@ -67,7 +67,9 @@ def sms_kodu_olustur():
     message = client.messages.create(
         body=mesaj,
             from_='+1XXXXXXXXXX',      # Twilio'dan aldığınız numara
-                to='+905510889971'         # SMS göndereceğiniz numara
-                )
+                to='+9055108
+                89971'         # SMS göndereceğiniz numara
+    )
+    )
 
-                print("SMS gönderildi:", message.sid)
+                print("SMS gönderildi:", message.sid))
